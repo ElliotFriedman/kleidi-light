@@ -7,12 +7,12 @@ export function PolicyEngineLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div className="flex min-h-screen bg-white text-[#222]">
+    <div className="flex min-h-screen bg-[#0a0a0b] text-[#F0F0F3]">
       <PolicyEngineSidebar />
 
       <div className="flex-1 flex flex-col">
-        <header className="h-14 border-b border-gray-200 flex items-center px-6 sticky top-0 bg-white z-10">
-          <span className="font-display font-light text-sm tracking-widest uppercase text-gray-400">
+        <header className="h-14 border-b border-zinc-800 flex items-center px-6 sticky top-0 bg-[#0a0a0b] z-10">
+          <span className="font-display font-light text-sm tracking-widest uppercase text-zinc-500">
             Kleidi Policy Engine
           </span>
         </header>

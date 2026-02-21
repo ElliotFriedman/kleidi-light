@@ -123,10 +123,10 @@ const alerts = [
 ];
 
 const STATUS_COLORS: Record<string, string> = {
-  executed: "text-emerald-600",
-  queued: "text-amber-600",
-  blocked: "text-red-600",
-  cancelled: "text-gray-400",
+  executed: "text-emerald-400",
+  queued: "text-amber-400",
+  blocked: "text-red-400",
+  cancelled: "text-zinc-600",
 };
 
 const ALERT_BORDER_COLORS: Record<string, string> = {
@@ -143,8 +143,8 @@ function AccountCard({
   return (
     <CardGlass
       className={cn(
-        "p-4 cursor-pointer transition-colors hover:bg-gray-50/80",
-        account.active && "border-l-2 border-l-black",
+        "p-4 cursor-pointer transition-colors hover:bg-zinc-900",
+        account.active && "border-l-2 border-l-[#F0F0F3]",
       )}
     >
       <div className="flex items-center gap-2 mb-1">
@@ -153,7 +153,7 @@ function AccountCard({
           {account.name}
         </span>
       </div>
-      <p className="font-body text-xs text-gray-400 truncate mb-2">
+      <p className="font-body text-xs font-normal text-zinc-500 truncate mb-2">
         {account.address}
       </p>
       <div className="flex items-center gap-1 mb-2">
@@ -165,7 +165,7 @@ function AccountCard({
         <span className="font-display font-light text-lg">
           {account.value}
         </span>
-        <span className="font-body font-light text-xs text-gray-400">
+        <span className="font-body font-normal text-xs text-zinc-500">
           {account.operators} operators
         </span>
       </div>
@@ -182,28 +182,28 @@ function TransactionRow({
     <CardGlass
       className={cn(
         "px-4 py-3",
-        tx.status === "blocked" && "bg-red-50/50",
+        tx.status === "blocked" && "bg-red-400/5",
       )}
     >
       <div className="flex items-center gap-3">
-        <span className="font-body font-light text-xs text-gray-400 w-16 shrink-0">
+        <span className="font-body font-normal text-xs text-zinc-500 w-16 shrink-0">
           {tx.time}
         </span>
-        <span className="font-body font-light text-sm w-24 shrink-0 truncate">
+        <span className="font-body font-normal text-sm w-24 shrink-0 truncate">
           {tx.operator}
         </span>
         <ActionBadge action={tx.action} />
-        <span className="font-body font-light text-sm text-gray-500 w-24 shrink-0 truncate">
+        <span className="font-body font-normal text-sm text-zinc-500 w-24 shrink-0 truncate">
           {tx.protocol}
         </span>
         <ChainBadge chain={tx.chain} />
-        <span className="font-body font-light text-sm flex-1 truncate">
+        <span className="font-body font-normal text-sm flex-1 truncate">
           {tx.assets}
         </span>
         <span
           className={cn(
             "font-display font-light text-xs tracking-wider uppercase shrink-0",
-            STATUS_COLORS[tx.status] ?? "text-gray-400",
+            STATUS_COLORS[tx.status] ?? "text-zinc-600",
           )}
         >
           {tx.status}
@@ -223,7 +223,7 @@ function PolicyEngineDashboard() {
           {accounts.map((account) => (
             <AccountCard key={account.address} account={account} />
           ))}
-          <button className="border border-gray-200 rounded-lg text-sm font-display font-light tracking-wider text-gray-500 hover:bg-gray-50 p-3 w-full">
+          <button className="border border-zinc-700 rounded-lg text-sm font-display font-light tracking-wider text-zinc-500 hover:border-zinc-500 hover:text-[#F0F0F3] p-3 w-full">
             + Create Account
           </button>
         </div>
@@ -264,7 +264,7 @@ function PolicyEngineDashboard() {
               className={cn("p-3", ALERT_BORDER_COLORS[alert.type])}
             >
               <p className="font-display font-light text-sm">{alert.title}</p>
-              <p className="font-body font-light text-xs text-gray-500 mt-1">
+              <p className="font-body font-normal text-xs text-zinc-500 mt-1">
                 {alert.desc}
               </p>
             </CardGlass>
@@ -274,13 +274,13 @@ function PolicyEngineDashboard() {
 
           <SectionLabel>QUICK ACTIONS</SectionLabel>
           <div className="flex flex-col gap-2">
-            <button className="w-full py-2.5 px-4 rounded-lg border border-red-300 text-red-600 hover:bg-red-50 text-sm font-display font-light tracking-wider">
+            <button className="w-full py-2.5 px-4 rounded-lg border border-red-500/40 text-red-400 hover:border-red-400 hover:bg-red-400/5 text-sm font-display font-light tracking-wider">
               Pause All Activity
             </button>
-            <button className="w-full py-2.5 px-4 rounded-lg border border-gray-200 text-gray-700 hover:bg-gray-50 text-sm font-display font-light tracking-wider">
+            <button className="w-full py-2.5 px-4 rounded-lg border border-zinc-700 text-zinc-300 hover:border-zinc-500 hover:text-[#F0F0F3] text-sm font-display font-light tracking-wider">
               Update Policy
             </button>
-            <button className="w-full py-2.5 px-4 rounded-lg border border-gray-200 text-gray-700 hover:bg-gray-50 text-sm font-display font-light tracking-wider">
+            <button className="w-full py-2.5 px-4 rounded-lg border border-zinc-700 text-zinc-300 hover:border-zinc-500 hover:text-[#F0F0F3] text-sm font-display font-light tracking-wider">
               Add Operator
             </button>
           </div>

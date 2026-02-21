@@ -2,7 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { useRouter } from "next/router";
 import { cn } from "@/lib/utils";
-import { NumberedCircle, GradientDivider } from "./shared";
+import { GradientDivider } from "./shared";
 
 interface NavItem {
   label: string;
@@ -30,22 +30,28 @@ function NavLink({ item }: { item: NavItem }) {
     <Link
       href={item.href}
       className={cn(
-        "flex items-center gap-3 px-4 py-3 transition-colors relative",
+        "flex items-center gap-3 px-3 py-2 rounded-lg transition-colors",
         isActive
-          ? "border-l-2 border-black text-black"
-          : "border-l-2 border-transparent text-gray-500 hover:text-gray-800 hover:bg-gray-50",
+          ? "bg-[#1c1c20] text-[#F0F0F3]"
+          : "text-zinc-500 hover:text-zinc-300 hover:bg-zinc-900",
       )}
     >
-      <NumberedCircle
-        number={item.number}
-        className={cn(isActive && "border-black")}
-      />
-      <span
+      <div
         className={cn(
-          "font-body font-light text-sm",
-          isActive && "font-normal",
+          "w-8 h-8 rounded-full border flex items-center justify-center",
+          isActive ? "border-zinc-600" : "border-zinc-700",
         )}
       >
+        <span
+          className={cn(
+            "font-display font-light text-xs",
+            isActive ? "text-[#F0F0F3]" : "text-zinc-500",
+          )}
+        >
+          {String(item.number).padStart(2, "0")}
+        </span>
+      </div>
+      <span className="font-body font-normal text-sm">
         {item.label}
       </span>
     </Link>
@@ -54,16 +60,31 @@ function NavLink({ item }: { item: NavItem }) {
 
 export function PolicyEngineSidebar() {
   return (
-    <aside className="w-64 sticky top-0 h-screen bg-white border-r border-gray-200 flex flex-col overflow-y-auto">
-      <div className="px-6 py-6">
-        <span className="font-display font-light text-sm tracking-widest uppercase text-gray-400">
-          Policy Engine
-        </span>
+    <aside className="w-56 sticky top-0 h-screen bg-[#111113] border-r border-zinc-800 flex flex-col overflow-y-auto">
+      <div className="flex justify-center py-8">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 32 32"
+          className="h-7 w-7"
+        >
+          <g transform="translate(16 16) scale(0.75) translate(-16 -16)">
+            <path
+              d="M9.75 5 H10.25 V14.9 L22 5 H22.8 L11.5 16 L22.8 27 H22 L10.25 17.1 V27 H9.75 Z"
+              fill="#a1a1aa"
+              transform="translate(6.3125 0)"
+            />
+            <path
+              d="M9.75 5 H10.25 V14.9 L22 5 H22.8 L11.5 16 L22.8 27 H22 L10.25 17.1 V27 H9.75 Z"
+              fill="#a1a1aa"
+              transform="translate(-6.3125 0) translate(32 0) scale(-1 1)"
+            />
+          </g>
+        </svg>
       </div>
 
       <GradientDivider />
 
-      <nav className="flex-1 py-4 flex flex-col gap-0.5">
+      <nav className="flex-1 py-4 px-4 flex flex-col gap-1">
         {NAV_ITEMS.map((item) => (
           <NavLink key={item.href} item={item} />
         ))}
@@ -71,8 +92,8 @@ export function PolicyEngineSidebar() {
 
       <GradientDivider />
 
-      <div className="px-6 py-4">
-        <span className="font-body font-light text-xs text-gray-400">
+      <div className="px-4 py-4">
+        <span className="font-body font-light text-xs text-zinc-600">
           Kleidi v2.0
         </span>
       </div>

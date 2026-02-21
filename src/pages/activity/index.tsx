@@ -13,10 +13,10 @@ import {
 import { cn } from "@/lib/utils";
 
 const STATUS_COLORS: Record<string, string> = {
-  executed: "text-emerald-600",
-  queued: "text-amber-600",
-  blocked: "text-red-600",
-  cancelled: "text-gray-400",
+  executed: "text-emerald-400",
+  queued: "text-amber-400",
+  blocked: "text-red-400",
+  cancelled: "text-zinc-600",
 };
 
 const filters = [
@@ -181,57 +181,57 @@ const TABLE_HEADERS = [
 
 function BlockedDetailTrace() {
   return (
-    <div className="bg-red-50 rounded-lg p-4 mx-4 mb-4">
-      <p className="font-body font-light text-xs text-gray-700 mb-2">
-        <span className="font-display font-light tracking-wider uppercase text-[10px] text-red-600">
+    <div className="bg-[#141416] border border-zinc-800 rounded-lg p-4 mx-4 mb-4">
+      <p className="font-body font-normal text-xs text-zinc-400 mb-2">
+        <span className="font-display font-light tracking-wider uppercase text-[10px] text-red-400">
           Policy Evaluation Trace
         </span>
       </p>
       <div className="font-body text-xs space-y-0.5">
         <div className="flex gap-2">
-          <span className="text-gray-400">├──</span>
-          <span className="text-gray-600">Contract whitelist:</span>
-          <span className="text-emerald-600">PASS ✓</span>
+          <span className="text-zinc-600">├──</span>
+          <span className="text-zinc-400">Contract whitelist:</span>
+          <span className="text-emerald-400">PASS ✓</span>
         </div>
         <div className="flex gap-2">
-          <span className="text-gray-400">├──</span>
-          <span className="text-gray-600">Token list:</span>
-          <span className="text-emerald-600">PASS ✓</span>
+          <span className="text-zinc-600">├──</span>
+          <span className="text-zinc-400">Token list:</span>
+          <span className="text-emerald-400">PASS ✓</span>
         </div>
         <div className="flex gap-2">
-          <span className="text-gray-400">├──</span>
-          <span className="text-gray-600">Value limit:</span>
-          <span className="text-red-600">
+          <span className="text-zinc-600">├──</span>
+          <span className="text-zinc-400">Value limit:</span>
+          <span className="text-red-400">
             FAIL ✗ — Transfer value 75,000 exceeds single transfer limit of
             50,000
           </span>
         </div>
         <div className="flex gap-2">
-          <span className="text-gray-400">├──</span>
-          <span className="text-gray-600">Rate limit:</span>
-          <span className="text-emerald-600">
+          <span className="text-zinc-600">├──</span>
+          <span className="text-zinc-400">Rate limit:</span>
+          <span className="text-emerald-400">
             PASS ✓{" "}
-            <span className="text-gray-400">
+            <span className="text-zinc-600">
               (skipped — previous check failed)
             </span>
           </span>
         </div>
         <div className="flex gap-2">
-          <span className="text-gray-400">└──</span>
-          <span className="text-gray-600">Destination whitelist:</span>
-          <span className="text-emerald-600">PASS ✓</span>
+          <span className="text-zinc-600">└──</span>
+          <span className="text-zinc-400">Destination whitelist:</span>
+          <span className="text-emerald-400">PASS ✓</span>
         </div>
       </div>
-      <div className="mt-3 pt-3 border-t border-red-200 font-body text-xs space-y-1">
-        <p className="text-gray-600">
-          <span className="text-gray-400">Blocked by:</span> Transfer Rules →
+      <div className="mt-3 pt-3 border-t border-zinc-800 font-body text-xs space-y-1">
+        <p className="text-zinc-400">
+          <span className="text-zinc-500">Blocked by:</span> Transfer Rules →
           Single Transaction Limit
         </p>
-        <p className="text-gray-600">
-          <span className="text-gray-400">Operator:</span> trader-1.eth
+        <p className="text-zinc-400">
+          <span className="text-zinc-500">Operator:</span> trader-1.eth
         </p>
-        <p className="text-gray-600">
-          <span className="text-gray-400">Target:</span> 0x3a1f...9c2 (Fund
+        <p className="text-zinc-400">
+          <span className="text-zinc-500">Target:</span> 0x3a1f...9c2 (Fund
           Treasury)
         </p>
       </div>
@@ -260,8 +260,8 @@ function ActivityPage() {
                 className={cn(
                   "border rounded-full px-3 py-1 text-xs font-display font-light tracking-wider",
                   filter.active
-                    ? "bg-gray-100 border-gray-300 text-gray-700"
-                    : "border-gray-200 text-gray-500",
+                    ? "bg-[#1c1c20] border-zinc-600 text-[#F0F0F3]"
+                    : "border-zinc-700 text-zinc-500",
                 )}
               >
                 {filter.label}: {filter.value}
@@ -276,11 +276,11 @@ function ActivityPage() {
           <CardGlass className="mt-3 overflow-hidden">
             <table className="w-full">
               <thead>
-                <tr className="border-b border-gray-100">
+                <tr className="border-b border-[#1e1e22]">
                   {TABLE_HEADERS.map((header) => (
                     <th
                       key={header}
-                      className="px-4 py-3 text-left font-display font-light text-xs tracking-wider text-gray-400 uppercase"
+                      className="px-4 py-3 text-left font-display font-light text-xs tracking-wider text-zinc-500 uppercase"
                     >
                       {header}
                     </th>
@@ -292,29 +292,29 @@ function ActivityPage() {
                   <React.Fragment key={i}>
                     <tr
                       className={cn(
-                        "border-b border-gray-50 hover:bg-gray-50/50 transition-colors",
-                        tx.status === "blocked" && "bg-red-50/50",
+                        "border-b border-[#1e1e22] hover:bg-zinc-900 transition-colors",
+                        tx.status === "blocked" && "bg-red-400/5",
                       )}
                     >
-                      <td className="px-4 py-3 font-body font-light text-xs text-gray-500 whitespace-nowrap">
+                      <td className="px-4 py-3 font-body font-normal text-xs text-zinc-500 whitespace-nowrap">
                         {tx.time}
                       </td>
-                      <td className="px-4 py-3 font-body font-light text-sm truncate max-w-[120px]">
+                      <td className="px-4 py-3 font-body font-normal text-sm truncate max-w-[120px]">
                         {tx.operator}
                       </td>
                       <td className="px-4 py-3">
                         <ChainBadge chain={tx.chain} />
                       </td>
-                      <td className="px-4 py-3 font-body font-light text-sm text-gray-500">
+                      <td className="px-4 py-3 font-body font-normal text-sm text-zinc-500">
                         {tx.protocol}
                       </td>
                       <td className="px-4 py-3">
                         <ActionBadge action={tx.action} />
                       </td>
-                      <td className="px-4 py-3 font-body font-light text-sm">
+                      <td className="px-4 py-3 font-body font-normal text-sm">
                         {tx.assets}
                       </td>
-                      <td className="px-4 py-3 font-body font-light text-sm text-gray-600">
+                      <td className="px-4 py-3 font-body font-normal text-sm text-zinc-400">
                         {tx.value}
                       </td>
                       <td className="px-4 py-3">
@@ -322,7 +322,7 @@ function ActivityPage() {
                           <span
                             className={cn(
                               "font-display font-light text-xs tracking-wider uppercase",
-                              STATUS_COLORS[tx.status] ?? "text-gray-400",
+                              STATUS_COLORS[tx.status] ?? "text-zinc-500",
                             )}
                           >
                             {tx.status}
@@ -365,10 +365,10 @@ function ActivityPage() {
                   <p className="font-display font-light text-sm">
                     {v.title}
                   </p>
-                  <p className="font-body font-light text-xs text-gray-500 mt-1">
+                  <p className="font-body font-normal text-xs text-zinc-500 mt-1">
                     {v.description}
                   </p>
-                  <p className="font-body font-light text-xs text-gray-400 mt-2">
+                  <p className="font-body font-normal text-xs text-zinc-500 mt-2">
                     {v.time}
                   </p>
                 </CardGlass>
@@ -377,15 +377,15 @@ function ActivityPage() {
 
             {/* Right — Pattern Analysis */}
             <div className="col-span-4">
-              <CardGlass className="p-4 bg-amber-50/50 border border-amber-200">
-                <p className="font-display font-light text-sm text-amber-700 mb-2">
+              <CardGlass className="p-4 bg-amber-400/10 border border-amber-400/20">
+                <p className="font-display font-light text-sm text-amber-400 mb-2">
                   Pattern Detected
                 </p>
-                <p className="font-body font-light text-xs text-gray-600">
+                <p className="font-body font-normal text-xs text-zinc-400">
                   trader-1.eth has attempted 3 blocked transactions in the last
                   48 hours
                 </p>
-                <p className="font-body font-light text-xs text-gray-500 mt-2">
+                <p className="font-body font-normal text-xs text-zinc-500 mt-2">
                   Recommendation: Review operator permissions or adjust transfer
                   limits
                 </p>
@@ -408,16 +408,16 @@ function ActivityPage() {
                   </span>
                   <PolicyToggle checked={channel.enabled} />
                 </div>
-                <p className="font-body font-light text-xs text-gray-500">
+                <p className="font-body font-normal text-xs text-zinc-500">
                   {channel.target}
                 </p>
                 <div className="flex items-center gap-1.5 mt-2">
                   {channel.enabled ? (
                     <StatusDot variant="success" />
                   ) : (
-                    <div className="w-2 h-2 rounded-full bg-gray-300" />
+                    <div className="w-2 h-2 rounded-full bg-zinc-700" />
                   )}
-                  <span className="font-body font-light text-xs text-gray-400">
+                  <span className="font-body font-normal text-xs text-zinc-500">
                     {channel.enabled ? "Enabled" : "Disabled"}
                   </span>
                 </div>
@@ -432,7 +432,7 @@ function ActivityPage() {
             {alertTriggers.map((trigger) => (
               <div key={trigger.label} className="flex items-center gap-2.5">
                 <PolicyCheckbox checked={trigger.checked} />
-                <span className="font-body font-light text-sm text-gray-600">
+                <span className="font-body font-normal text-sm text-zinc-400">
                   {trigger.label}
                 </span>
               </div>
