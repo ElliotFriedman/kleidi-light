@@ -61,7 +61,7 @@ export function SectionLabel({
   return (
     <span
       className={cn(
-        "text-sm tracking-widest uppercase text-zinc-500 font-display font-light",
+        "text-sm tracking-widest uppercase text-zinc-400 font-display font-light",
         className,
       )}
     >
@@ -98,7 +98,7 @@ export function PolicyInput({
       className={cn(
         "w-full px-3 py-1.5 bg-[#141416] border border-zinc-800 rounded-md font-body font-normal text-sm text-[#F0F0F3]",
         "focus:outline-none focus:ring-1 focus:ring-zinc-700 focus:border-zinc-600",
-        "placeholder:text-zinc-600",
+        "placeholder:text-zinc-500",
         className,
       )}
       {...props}

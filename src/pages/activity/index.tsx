@@ -16,7 +16,7 @@ const STATUS_COLORS: Record<string, string> = {
   executed: "text-emerald-400",
   queued: "text-amber-400",
   blocked: "text-red-400",
-  cancelled: "text-zinc-600",
+  cancelled: "text-zinc-500",
 };
 
 const filters = [
@@ -182,56 +182,56 @@ const TABLE_HEADERS = [
 function BlockedDetailTrace() {
   return (
     <div className="bg-[#141416] border border-zinc-800 rounded-lg p-4 mx-4 mb-4">
-      <p className="font-body font-normal text-xs text-zinc-400 mb-2">
+      <p className="font-body font-normal text-xs text-zinc-300 mb-2">
         <span className="font-display font-light tracking-wider uppercase text-[10px] text-red-400">
           Policy Evaluation Trace
         </span>
       </p>
       <div className="font-body text-xs space-y-0.5">
         <div className="flex gap-2">
-          <span className="text-zinc-600">├──</span>
-          <span className="text-zinc-400">Contract whitelist:</span>
+          <span className="text-zinc-500">├──</span>
+          <span className="text-zinc-300">Contract whitelist:</span>
           <span className="text-emerald-400">PASS ✓</span>
         </div>
         <div className="flex gap-2">
-          <span className="text-zinc-600">├──</span>
-          <span className="text-zinc-400">Token list:</span>
+          <span className="text-zinc-500">├──</span>
+          <span className="text-zinc-300">Token list:</span>
           <span className="text-emerald-400">PASS ✓</span>
         </div>
         <div className="flex gap-2">
-          <span className="text-zinc-600">├──</span>
-          <span className="text-zinc-400">Value limit:</span>
+          <span className="text-zinc-500">├──</span>
+          <span className="text-zinc-300">Value limit:</span>
           <span className="text-red-400">
             FAIL ✗ — Transfer value 75,000 exceeds single transfer limit of
             50,000
           </span>
         </div>
         <div className="flex gap-2">
-          <span className="text-zinc-600">├──</span>
-          <span className="text-zinc-400">Rate limit:</span>
+          <span className="text-zinc-500">├──</span>
+          <span className="text-zinc-300">Rate limit:</span>
           <span className="text-emerald-400">
             PASS ✓{" "}
-            <span className="text-zinc-600">
+            <span className="text-zinc-500">
               (skipped — previous check failed)
             </span>
           </span>
         </div>
         <div className="flex gap-2">
-          <span className="text-zinc-600">└──</span>
-          <span className="text-zinc-400">Destination whitelist:</span>
+          <span className="text-zinc-500">└──</span>
+          <span className="text-zinc-300">Destination whitelist:</span>
           <span className="text-emerald-400">PASS ✓</span>
         </div>
       </div>
       <div className="mt-3 pt-3 border-t border-zinc-800 font-body text-xs space-y-1">
-        <p className="text-zinc-400">
-          <span className="text-zinc-500">Blocked by:</span> Transfer Rules →
+        <p className="text-zinc-300">
+          <span className="text-zinc-400">Blocked by:</span> Transfer Rules →
           Single Transaction Limit
         </p>
-        <p className="text-zinc-400">
-          <span className="text-zinc-500">Operator:</span> trader-1.eth
+        <p className="text-zinc-300">
+          <span className="text-zinc-400">Operator:</span> trader-1.eth
         </p>
-        <p className="text-zinc-400">
-          <span className="text-zinc-500">Target:</span> 0x3a1f...9c2 (Fund
+        <p className="text-zinc-300">
+          <span className="text-zinc-400">Target:</span> 0x3a1f...9c2 (Fund
           Treasury)
         </p>
       </div>
@@ -261,7 +261,7 @@ function ActivityPage() {
                   "border rounded-full px-3 py-1 text-xs font-display font-light tracking-wider",
                   filter.active
                     ? "bg-[#1c1c20] border-zinc-600 text-[#F0F0F3]"
-                    : "border-zinc-700 text-zinc-500",
+                    : "border-zinc-700 text-zinc-400",
                 )}
               >
                 {filter.label}: {filter.value}
@@ -280,7 +280,7 @@ function ActivityPage() {
                   {TABLE_HEADERS.map((header) => (
                     <th
                       key={header}
-                      className="px-4 py-3 text-left font-display font-light text-xs tracking-wider text-zinc-500 uppercase"
+                      className="px-4 py-3 text-left font-display font-light text-xs tracking-wider text-zinc-400 uppercase"
                     >
                       {header}
                     </th>
@@ -296,7 +296,7 @@ function ActivityPage() {
                         tx.status === "blocked" && "bg-red-400/5",
                       )}
                     >
-                      <td className="px-4 py-3 font-body font-normal text-xs text-zinc-500 whitespace-nowrap">
+                      <td className="px-4 py-3 font-body font-normal text-xs text-zinc-400 whitespace-nowrap">
                         {tx.time}
                       </td>
                       <td className="px-4 py-3 font-body font-normal text-sm truncate max-w-[120px]">
@@ -305,7 +305,7 @@ function ActivityPage() {
                       <td className="px-4 py-3">
                         <ChainBadge chain={tx.chain} />
                       </td>
-                      <td className="px-4 py-3 font-body font-normal text-sm text-zinc-500">
+                      <td className="px-4 py-3 font-body font-normal text-sm text-zinc-400">
                         {tx.protocol}
                       </td>
                       <td className="px-4 py-3">
@@ -314,7 +314,7 @@ function ActivityPage() {
                       <td className="px-4 py-3 font-body font-normal text-sm">
                         {tx.assets}
                       </td>
-                      <td className="px-4 py-3 font-body font-normal text-sm text-zinc-400">
+                      <td className="px-4 py-3 font-body font-normal text-sm text-zinc-300">
                         {tx.value}
                       </td>
                       <td className="px-4 py-3">
@@ -322,7 +322,7 @@ function ActivityPage() {
                           <span
                             className={cn(
                               "font-display font-light text-xs tracking-wider uppercase",
-                              STATUS_COLORS[tx.status] ?? "text-zinc-500",
+                              STATUS_COLORS[tx.status] ?? "text-zinc-400",
                             )}
                           >
                             {tx.status}
@@ -365,10 +365,10 @@ function ActivityPage() {
                   <p className="font-display font-light text-sm">
                     {v.title}
                   </p>
-                  <p className="font-body font-normal text-xs text-zinc-500 mt-1">
+                  <p className="font-body font-normal text-xs text-zinc-400 mt-1">
                     {v.description}
                   </p>
-                  <p className="font-body font-normal text-xs text-zinc-500 mt-2">
+                  <p className="font-body font-normal text-xs text-zinc-400 mt-2">
                     {v.time}
                   </p>
                 </CardGlass>
@@ -381,11 +381,11 @@ function ActivityPage() {
                 <p className="font-display font-light text-sm text-amber-400 mb-2">
                   Pattern Detected
                 </p>
-                <p className="font-body font-normal text-xs text-zinc-400">
+                <p className="font-body font-normal text-xs text-zinc-300">
                   trader-1.eth has attempted 3 blocked transactions in the last
                   48 hours
                 </p>
-                <p className="font-body font-normal text-xs text-zinc-500 mt-2">
+                <p className="font-body font-normal text-xs text-zinc-400 mt-2">
                   Recommendation: Review operator permissions or adjust transfer
                   limits
                 </p>
@@ -408,7 +408,7 @@ function ActivityPage() {
                   </span>
                   <PolicyToggle checked={channel.enabled} />
                 </div>
-                <p className="font-body font-normal text-xs text-zinc-500">
+                <p className="font-body font-normal text-xs text-zinc-400">
                   {channel.target}
                 </p>
                 <div className="flex items-center gap-1.5 mt-2">
@@ -417,7 +417,7 @@ function ActivityPage() {
                   ) : (
                     <div className="w-2 h-2 rounded-full bg-zinc-700" />
                   )}
-                  <span className="font-body font-normal text-xs text-zinc-500">
+                  <span className="font-body font-normal text-xs text-zinc-400">
                     {channel.enabled ? "Enabled" : "Disabled"}
                   </span>
                 </div>
@@ -432,7 +432,7 @@ function ActivityPage() {
             {alertTriggers.map((trigger) => (
               <div key={trigger.label} className="flex items-center gap-2.5">
                 <PolicyCheckbox checked={trigger.checked} />
-                <span className="font-body font-normal text-sm text-zinc-400">
+                <span className="font-body font-normal text-sm text-zinc-300">
                   {trigger.label}
                 </span>
               </div>

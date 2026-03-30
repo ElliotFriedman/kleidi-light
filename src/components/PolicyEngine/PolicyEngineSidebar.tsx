@@ -33,7 +33,7 @@ function NavLink({ item }: { item: NavItem }) {
         "flex items-center gap-3 px-3 py-2 rounded-lg transition-colors",
         isActive
           ? "bg-[#1c1c20] text-[#F0F0F3]"
-          : "text-zinc-500 hover:text-zinc-300 hover:bg-zinc-900",
+          : "text-zinc-300 hover:text-zinc-200 hover:bg-zinc-900",
       )}
     >
       <div
@@ -45,7 +45,7 @@ function NavLink({ item }: { item: NavItem }) {
         <span
           className={cn(
             "font-display font-light text-xs",
-            isActive ? "text-[#F0F0F3]" : "text-zinc-500",
+            isActive ? "text-[#F0F0F3]" : "text-zinc-300",
           )}
         >
           {String(item.number).padStart(2, "0")}
@@ -93,7 +93,7 @@ export function PolicyEngineSidebar() {
       <GradientDivider />
 
       <div className="px-4 py-4">
-        <span className="font-body font-light text-xs text-zinc-600">
+        <span className="font-body font-light text-xs text-zinc-500">
           Kleidi v2.0
         </span>
       </div>

@@ -126,7 +126,7 @@ const STATUS_COLORS: Record<string, string> = {
   executed: "text-emerald-400",
   queued: "text-amber-400",
   blocked: "text-red-400",
-  cancelled: "text-zinc-600",
+  cancelled: "text-zinc-500",
 };
 
 const ALERT_BORDER_COLORS: Record<string, string> = {
@@ -153,7 +153,7 @@ function AccountCard({
           {account.name}
         </span>
       </div>
-      <p className="font-body text-xs font-normal text-zinc-500 truncate mb-2">
+      <p className="font-body text-xs font-normal text-zinc-400 truncate mb-2">
         {account.address}
       </p>
       <div className="flex items-center gap-1 mb-2">
@@ -165,7 +165,7 @@ function AccountCard({
         <span className="font-display font-light text-lg">
           {account.value}
         </span>
-        <span className="font-body font-normal text-xs text-zinc-500">
+        <span className="font-body font-normal text-xs text-zinc-400">
           {account.operators} operators
         </span>
       </div>
@@ -186,14 +186,14 @@ function TransactionRow({
       )}
     >
       <div className="flex items-center gap-3">
-        <span className="font-body font-normal text-xs text-zinc-500 w-16 shrink-0">
+        <span className="font-body font-normal text-xs text-zinc-400 w-16 shrink-0">
           {tx.time}
         </span>
         <span className="font-body font-normal text-sm w-24 shrink-0 truncate">
           {tx.operator}
         </span>
         <ActionBadge action={tx.action} />
-        <span className="font-body font-normal text-sm text-zinc-500 w-24 shrink-0 truncate">
+        <span className="font-body font-normal text-sm text-zinc-400 w-24 shrink-0 truncate">
           {tx.protocol}
         </span>
         <ChainBadge chain={tx.chain} />
@@ -203,7 +203,7 @@ function TransactionRow({
         <span
           className={cn(
             "font-display font-light text-xs tracking-wider uppercase shrink-0",
-            STATUS_COLORS[tx.status] ?? "text-zinc-600",
+            STATUS_COLORS[tx.status] ?? "text-zinc-500",
           )}
         >
           {tx.status}
@@ -223,7 +223,7 @@ function PolicyEngineDashboard() {
           {accounts.map((account) => (
             <AccountCard key={account.address} account={account} />
           ))}
-          <button className="border border-zinc-700 rounded-lg text-sm font-display font-light tracking-wider text-zinc-500 hover:border-zinc-500 hover:text-[#F0F0F3] p-3 w-full">
+          <button className="border border-zinc-700 rounded-lg text-sm font-display font-light tracking-wider text-zinc-400 hover:border-zinc-500 hover:text-[#F0F0F3] p-3 w-full">
             + Create Account
           </button>
         </div>
@@ -264,7 +264,7 @@ function PolicyEngineDashboard() {
               className={cn("p-3", ALERT_BORDER_COLORS[alert.type])}
             >
               <p className="font-display font-light text-sm">{alert.title}</p>
-              <p className="font-body font-normal text-xs text-zinc-500 mt-1">
+              <p className="font-body font-normal text-xs text-zinc-400 mt-1">
                 {alert.desc}
               </p>
             </CardGlass>

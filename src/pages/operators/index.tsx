@@ -118,7 +118,7 @@ function OperatorsPage() {
           <h2 className="font-display font-light text-2xl tracking-wider">
             Operator Management
           </h2>
-          <p className="font-body font-normal text-zinc-500 text-sm">
+          <p className="font-body font-normal text-zinc-400 text-sm">
             Add, configure, and monitor operators authorized to execute
             transactions within policy boundaries.
           </p>
@@ -130,7 +130,7 @@ function OperatorsPage() {
                   {TABLE_HEADERS.map((header) => (
                     <th
                       key={header}
-                      className="text-left px-4 py-3 font-display font-light text-sm tracking-wider text-zinc-500 uppercase"
+                      className="text-left px-4 py-3 font-display font-light text-sm tracking-wider text-zinc-400 uppercase"
                     >
                       {header}
                     </th>
@@ -145,13 +145,13 @@ function OperatorsPage() {
                       i < operators.length - 1 && "border-b border-[#1e1e22]",
                     )}
                   >
-                    <td className="px-4 py-3 font-body font-normal text-sm text-zinc-400">
+                    <td className="px-4 py-3 font-body font-normal text-sm text-zinc-300">
                       {op.name}
                     </td>
-                    <td className="px-4 py-3 font-body font-normal text-sm text-zinc-400">
+                    <td className="px-4 py-3 font-body font-normal text-sm text-zinc-300">
                       {op.role}
                     </td>
-                    <td className="px-4 py-3 font-body font-normal text-sm text-zinc-400">
+                    <td className="px-4 py-3 font-body font-normal text-sm text-zinc-300">
                       {op.access}
                     </td>
                     <td className="px-4 py-3">
@@ -162,15 +162,15 @@ function OperatorsPage() {
                           ))}
                         </div>
                       ) : (
-                        <span className="font-body font-normal text-sm text-zinc-500">
+                        <span className="font-body font-normal text-sm text-zinc-400">
                           —
                         </span>
                       )}
                     </td>
-                    <td className="px-4 py-3 font-body font-normal text-sm text-zinc-400">
+                    <td className="px-4 py-3 font-body font-normal text-sm text-zinc-300">
                       {op.lastActive}
                     </td>
-                    <td className="px-4 py-3 font-body font-normal text-sm text-zinc-400">
+                    <td className="px-4 py-3 font-body font-normal text-sm text-zinc-300">
                       {op.session}
                     </td>
                     <td className="px-4 py-3">
@@ -183,7 +183,7 @@ function OperatorsPage() {
                             "font-body font-normal text-sm",
                             op.status === "Active"
                               ? "text-emerald-400"
-                              : "text-zinc-500",
+                              : "text-zinc-400",
                           )}
                         >
                           {op.status}
@@ -229,21 +229,21 @@ function OperatorsPage() {
 
             <div className="space-y-4">
               <div className="space-y-1.5">
-                <label className="font-body font-normal text-sm text-zinc-500">
+                <label className="font-body font-normal text-sm text-zinc-400">
                   Address or ENS
                 </label>
                 <PolicyInput placeholder="0x... or name.eth" readOnly />
               </div>
 
               <div className="space-y-1.5">
-                <label className="font-body font-normal text-sm text-zinc-500">
+                <label className="font-body font-normal text-sm text-zinc-400">
                   Label
                 </label>
                 <PolicyInput placeholder="Human-readable name" readOnly />
               </div>
 
               <div className="space-y-1.5">
-                <label className="font-body font-normal text-sm text-zinc-500">
+                <label className="font-body font-normal text-sm text-zinc-400">
                   Role
                 </label>
                 <div className="flex items-center gap-2">
@@ -254,7 +254,7 @@ function OperatorsPage() {
                         "px-4 py-2 rounded-md border text-sm font-body font-normal cursor-default",
                         role === "Trader"
                           ? "border-[#F0F0F3] bg-[#1c1c20] text-[#F0F0F3]"
-                          : "border-zinc-700 text-zinc-500",
+                          : "border-zinc-700 text-zinc-400",
                       )}
                     >
                       {role}
@@ -274,7 +274,7 @@ function OperatorsPage() {
                   <p className="font-display font-light text-sm tracking-wider">
                     {step.title}
                   </p>
-                  <p className="font-body font-normal text-xs text-zinc-500">
+                  <p className="font-body font-normal text-xs text-zinc-400">
                     {step.subtitle}
                   </p>
                 </div>
@@ -303,7 +303,7 @@ function OperatorsPage() {
             {/* Left — Session & Permissions */}
             <CardGlass className="p-6 space-y-5">
               <div className="space-y-2">
-                <p className="font-body font-normal text-sm text-zinc-500">
+                <p className="font-body font-normal text-sm text-zinc-400">
                   Current session
                 </p>
                 <p className="font-display font-light text-sm tracking-wider">
@@ -315,20 +315,20 @@ function OperatorsPage() {
               </div>
 
               <div className="space-y-2">
-                <p className="font-body font-normal text-sm text-zinc-500">
+                <p className="font-body font-normal text-sm text-zinc-400">
                   Permission summary
                 </p>
                 <ul className="space-y-1.5">
-                  <li className="font-body font-normal text-sm text-zinc-400">
+                  <li className="font-body font-normal text-sm text-zinc-300">
                     Interact with: Aave v3, Morpho, Uniswap v3
                   </li>
-                  <li className="font-body font-normal text-sm text-zinc-400">
+                  <li className="font-body font-normal text-sm text-zinc-300">
                     Allowed chains: Ethereum, Arbitrum, Base
                   </li>
-                  <li className="font-body font-normal text-sm text-zinc-400">
+                  <li className="font-body font-normal text-sm text-zinc-300">
                     Max single transaction: 100,000 USDC equivalent
                   </li>
-                  <li className="font-body font-normal text-sm text-zinc-400">
+                  <li className="font-body font-normal text-sm text-zinc-300">
                     Rate limit: 20 transactions/hour
                   </li>
                 </ul>
@@ -360,20 +360,20 @@ function OperatorsPage() {
                         "border-b border-[#1e1e22]",
                     )}
                   >
-                    <span className="font-body font-normal text-xs text-zinc-500 w-14 shrink-0">
+                    <span className="font-body font-normal text-xs text-zinc-400 w-14 shrink-0">
                       {tx.time}
                     </span>
                     <ActionBadge action={tx.action} />
-                    <span className="font-body font-normal text-sm text-zinc-400 flex-1 truncate">
+                    <span className="font-body font-normal text-sm text-zinc-300 flex-1 truncate">
                       {tx.detail}
                     </span>
-                    <span className="font-body font-normal text-xs text-zinc-500 shrink-0">
+                    <span className="font-body font-normal text-xs text-zinc-400 shrink-0">
                       {tx.protocol}
                     </span>
                     <span
                       className={cn(
                         "font-display font-light text-xs tracking-wider uppercase shrink-0",
-                        STATUS_COLORS[tx.status] ?? "text-zinc-500",
+                        STATUS_COLORS[tx.status] ?? "text-zinc-400",
                       )}
                     >
                       {tx.status}
@@ -386,12 +386,12 @@ function OperatorsPage() {
 
               <SectionLabel>POLICY VIOLATIONS</SectionLabel>
 
-              <p className="font-body font-normal text-sm text-zinc-400">
+              <p className="font-body font-normal text-sm text-zinc-300">
                 1 blocked transaction in last 24 hours
               </p>
 
               <div className="bg-red-400/5 border border-red-400/20 rounded p-3">
-                <p className="font-body font-normal text-sm text-zinc-400">
+                <p className="font-body font-normal text-sm text-zinc-300">
                   Transfer to 0x3a1f...9c2 exceeded single transfer limit
                   (75,000 &gt; 50,000 threshold)
                 </p>

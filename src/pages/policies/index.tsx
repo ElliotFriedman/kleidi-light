@@ -97,7 +97,7 @@ function CategoryNav({ activeNum }: { activeNum: number }) {
                 className={`font-body text-xs tracking-wider ${
                   isActive
                     ? "font-normal text-[#F0F0F3]"
-                    : "font-light text-zinc-500"
+                    : "font-light text-zinc-300"
                 }`}
               >
                 {cat.label}
@@ -123,7 +123,7 @@ function ContractWhitelist() {
           Contract Whitelist
         </h3>
       </div>
-      <p className="font-body font-normal text-zinc-500 text-sm mb-6 ml-[52px]">
+      <p className="font-body font-normal text-zinc-400 text-sm mb-6 ml-[52px]">
         Define which smart contracts operators can interact with.
       </p>
 
@@ -134,22 +134,22 @@ function ContractWhitelist() {
       <table className="w-full text-sm">
         <thead>
           <tr className="border-b border-zinc-800">
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-3 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-3 pr-4">
               Protocol
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-3 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-3 pr-4">
               Contract
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-3 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-3 pr-4">
               Address
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-3 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-3 pr-4">
               Chains
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-3 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-3 pr-4">
               Functions
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-3">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-3">
               Status
             </th>
           </tr>
@@ -157,13 +157,13 @@ function ContractWhitelist() {
         <tbody>
           {/* Aave v3 row */}
           <tr className="border-b border-[#1e1e22]">
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               Aave v3
             </td>
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               Pool
             </td>
-            <td className="font-body font-normal text-sm text-zinc-500 py-3 pr-4 font-mono text-xs">
+            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4 font-mono text-xs">
               0x87870...2a1
             </td>
             <td className="py-3 pr-4">
@@ -173,13 +173,13 @@ function ContractWhitelist() {
                 <ChainBadge chain="BASE" />
               </div>
             </td>
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               4 of 12 allowed
             </td>
             <td className="py-3">
               <div className="flex items-center gap-1.5">
                 <StatusDot variant="success" />
-                <span className="font-body font-normal text-sm text-zinc-400">
+                <span className="font-body font-normal text-sm text-zinc-300">
                   Active
                 </span>
               </div>
@@ -223,7 +223,7 @@ function ContractWhitelist() {
                     className="flex items-center gap-2 cursor-pointer"
                   >
                     <PolicyCheckbox checked={item.on} />
-                    <span className="font-mono text-xs text-zinc-600">
+                    <span className="font-mono text-xs text-zinc-500">
                       {item.fn}
                     </span>
                   </label>
@@ -232,7 +232,7 @@ function ContractWhitelist() {
               <SectionLabel className="text-xs mb-2 block">
                 Parameter Constraints (per function)
               </SectionLabel>
-              <div className="font-body text-xs text-zinc-500 space-y-1 pl-4">
+              <div className="font-body text-xs text-zinc-400 space-y-1 pl-4">
                 <p>
                   └── supply: max amount = 500,000 USDC equivalent per call
                 </p>
@@ -248,13 +248,13 @@ function ContractWhitelist() {
 
           {/* Morpho row */}
           <tr className="border-b border-[#1e1e22]">
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               Morpho
             </td>
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               Blue
             </td>
-            <td className="font-body font-normal text-sm text-zinc-500 py-3 pr-4 font-mono text-xs">
+            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4 font-mono text-xs">
               0x331f...8c3
             </td>
             <td className="py-3 pr-4">
@@ -263,13 +263,13 @@ function ContractWhitelist() {
                 <ChainBadge chain="BASE" />
               </div>
             </td>
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               3 of 8 allowed
             </td>
             <td className="py-3">
               <div className="flex items-center gap-1.5">
                 <StatusDot variant="success" />
-                <span className="font-body font-normal text-sm text-zinc-400">
+                <span className="font-body font-normal text-sm text-zinc-300">
                   Active
                 </span>
               </div>
@@ -278,13 +278,13 @@ function ContractWhitelist() {
 
           {/* Uniswap v3 row */}
           <tr className="border-b border-[#1e1e22]">
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               Uniswap v3
             </td>
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               SwapRouter02
             </td>
-            <td className="font-body font-normal text-sm text-zinc-500 py-3 pr-4 font-mono text-xs">
+            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4 font-mono text-xs">
               0x68b3...f2e
             </td>
             <td className="py-3 pr-4">
@@ -293,13 +293,13 @@ function ContractWhitelist() {
                 <ChainBadge chain="ARB" />
               </div>
             </td>
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               2 of 6 allowed
             </td>
             <td className="py-3">
               <div className="flex items-center gap-1.5">
                 <StatusDot variant="success" />
-                <span className="font-body font-normal text-sm text-zinc-400">
+                <span className="font-body font-normal text-sm text-zinc-300">
                   Active
                 </span>
               </div>
@@ -324,62 +324,62 @@ function TokenControls() {
           Token Controls
         </h3>
       </div>
-      <p className="font-body font-normal text-zinc-500 text-sm mb-6 ml-[52px]">
+      <p className="font-body font-normal text-zinc-400 text-sm mb-6 ml-[52px]">
         Define which tokens operators can interact with and set approval limits.
       </p>
 
       <table className="w-full text-sm mb-4">
         <thead>
           <tr className="border-b border-zinc-800">
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-3 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-3 pr-4">
               Token
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-3 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-3 pr-4">
               Symbol
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-3 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-3 pr-4">
               Chains
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-3 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-3 pr-4">
               Max Approval
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-3 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-3 pr-4">
               Max Holding
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-3 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-3 pr-4">
               Rate Limit (24hr)
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-3">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-3">
               Status
             </th>
           </tr>
         </thead>
         <tbody>
           <tr className="border-b border-[#1e1e22]">
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               USD Coin
             </td>
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               USDC
             </td>
             <td className="py-3 pr-4">
-              <span className="font-body font-normal text-sm text-zinc-500">
+              <span className="font-body font-normal text-sm text-zinc-400">
                 All
               </span>
             </td>
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               500,000
             </td>
-            <td className="font-body font-normal text-sm text-zinc-500 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
               No limit
             </td>
-            <td className="font-body font-normal text-sm text-zinc-500 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
               —
             </td>
             <td className="py-3">
               <div className="flex items-center gap-1.5">
                 <StatusDot variant="success" />
-                <span className="font-body font-normal text-sm text-zinc-400">
+                <span className="font-body font-normal text-sm text-zinc-300">
                   Active
                 </span>
               </div>
@@ -391,7 +391,7 @@ function TokenControls() {
             <td colSpan={7} className="bg-[#141416] px-6 py-4">
               <div className="space-y-4">
                 <div>
-                  <span className="font-body font-normal text-xs text-zinc-500 block mb-2">
+                  <span className="font-body font-normal text-xs text-zinc-400 block mb-2">
                     Approved chains
                   </span>
                   <div className="flex gap-1.5">
@@ -402,7 +402,7 @@ function TokenControls() {
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
-                  <span className="font-body font-normal text-xs text-zinc-500 w-48">
+                  <span className="font-body font-normal text-xs text-zinc-400 w-48">
                     Max approval per tx
                   </span>
                   <PolicyInput
@@ -410,12 +410,12 @@ function TokenControls() {
                     readOnly
                     className="w-32 text-right"
                   />
-                  <span className="font-body font-normal text-xs text-zinc-500">
+                  <span className="font-body font-normal text-xs text-zinc-400">
                     USDC
                   </span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <span className="font-body font-normal text-xs text-zinc-500 w-48">
+                  <span className="font-body font-normal text-xs text-zinc-400 w-48">
                     Max cumulative approval
                   </span>
                   <PolicyInput
@@ -423,30 +423,30 @@ function TokenControls() {
                     readOnly
                     className="w-32 text-right"
                   />
-                  <span className="font-body font-normal text-xs text-zinc-500">
+                  <span className="font-body font-normal text-xs text-zinc-400">
                     USDC (rolling 24h)
                   </span>
                 </div>
                 <div>
-                  <span className="font-body font-normal text-xs text-zinc-500 block mb-2">
+                  <span className="font-body font-normal text-xs text-zinc-400 block mb-2">
                     Approval targets
                   </span>
                   <div className="flex flex-col gap-2">
                     <label className="flex items-center gap-2 cursor-pointer">
                       <PolicyCheckbox checked={true} />
-                      <span className="font-body font-normal text-xs text-zinc-400">
+                      <span className="font-body font-normal text-xs text-zinc-300">
                         Whitelisted contracts only
                       </span>
                     </label>
                     <label className="flex items-center gap-2 cursor-pointer">
                       <PolicyCheckbox checked={false} />
-                      <span className="font-body font-normal text-xs text-zinc-400">
+                      <span className="font-body font-normal text-xs text-zinc-300">
                         Any verified contract
                       </span>
                     </label>
                     <label className="flex items-center gap-2 cursor-pointer">
                       <PolicyCheckbox checked={false} />
-                      <span className="font-body font-normal text-xs text-zinc-400">
+                      <span className="font-body font-normal text-xs text-zinc-300">
                         Any address
                       </span>
                     </label>
@@ -454,7 +454,7 @@ function TokenControls() {
                 </div>
                 <label className="flex items-center gap-2 cursor-pointer">
                   <PolicyCheckbox checked={true} />
-                  <span className="font-body font-normal text-xs text-zinc-400">
+                  <span className="font-body font-normal text-xs text-zinc-300">
                     Revoke existing approvals on policy update
                   </span>
                 </label>
@@ -463,40 +463,40 @@ function TokenControls() {
           </tr>
 
           <tr className="border-b border-[#1e1e22]">
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               Wrapped Ether
             </td>
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               WETH
             </td>
             <td className="py-3 pr-4">
-              <span className="font-body font-normal text-sm text-zinc-500">
+              <span className="font-body font-normal text-sm text-zinc-400">
                 All
               </span>
             </td>
-            <td className="font-body font-normal text-sm text-zinc-500 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
               No limit
             </td>
-            <td className="font-body font-normal text-sm text-zinc-500 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
               No limit
             </td>
-            <td className="font-body font-normal text-sm text-zinc-500 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
               —
             </td>
             <td className="py-3">
               <div className="flex items-center gap-1.5">
                 <StatusDot variant="success" />
-                <span className="font-body font-normal text-sm text-zinc-400">
+                <span className="font-body font-normal text-sm text-zinc-300">
                   Active
                 </span>
               </div>
             </td>
           </tr>
           <tr className="border-b border-[#1e1e22]">
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               Wrapped stETH
             </td>
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               wstETH
             </td>
             <td className="py-3 pr-4">
@@ -505,19 +505,19 @@ function TokenControls() {
                 <ChainBadge chain="ARB" />
               </div>
             </td>
-            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-3 pr-4">
               1,000,000
             </td>
-            <td className="font-body font-normal text-sm text-zinc-500 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
               No limit
             </td>
-            <td className="font-body font-normal text-sm text-zinc-500 py-3 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-400 py-3 pr-4">
               —
             </td>
             <td className="py-3">
               <div className="flex items-center gap-1.5">
                 <StatusDot variant="success" />
-                <span className="font-body font-normal text-sm text-zinc-400">
+                <span className="font-body font-normal text-sm text-zinc-300">
                   Active
                 </span>
               </div>
@@ -533,19 +533,19 @@ function TokenControls() {
         </SectionLabel>
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={true} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Allow all stablecoins (USDC, USDT, DAI, FRAX)
           </span>
         </label>
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={false} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Allow all LSTs (wstETH, cbETH, rETH)
           </span>
         </label>
         <div className="flex items-center gap-3">
           <PolicyToggle checked={true} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Block all except listed
           </span>
         </div>
@@ -567,7 +567,7 @@ function TransferRules() {
           Transfer Rules
         </h3>
       </div>
-      <p className="font-body font-normal text-zinc-500 text-sm mb-6 ml-[52px]">
+      <p className="font-body font-normal text-zinc-400 text-sm mb-6 ml-[52px]">
         Control how value moves out of the account.
       </p>
 
@@ -578,19 +578,19 @@ function TransferRules() {
       <div className="flex flex-col gap-2 mb-6">
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={true} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Whitelisted addresses only (recommended)
           </span>
         </label>
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={false} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Any address (operator discretion)
           </span>
         </label>
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={false} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Whitelisted addresses + verified contracts
           </span>
         </label>
@@ -603,19 +603,19 @@ function TransferRules() {
       <div className="flex flex-col gap-2 mb-6">
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={true} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Requires owner approval
           </span>
         </label>
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={false} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Operator can add with 48 hour delay
           </span>
         </label>
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={false} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Operator can add immediately
           </span>
         </label>
@@ -626,16 +626,16 @@ function TransferRules() {
         Single Transaction Limits
       </SectionLabel>
       <div className="flex items-center gap-3 mb-4">
-        <span className="font-body font-normal text-sm text-zinc-500 w-48">
+        <span className="font-body font-normal text-sm text-zinc-400 w-48">
           Max value per transfer
         </span>
         <PolicyInput value="100,000" readOnly className="w-32 text-right" />
-        <span className="font-body font-normal text-xs text-zinc-500">
+        <span className="font-body font-normal text-xs text-zinc-400">
           USD equivalent
         </span>
       </div>
 
-      <span className="font-body font-normal text-xs text-zinc-500 block mb-2">
+      <span className="font-body font-normal text-xs text-zinc-400 block mb-2">
         Per-token overrides
       </span>
       <div className="space-y-2 pl-4 mb-6">
@@ -645,10 +645,10 @@ function TransferRules() {
           { token: "wstETH", val: "25" },
         ].map((o) => (
           <div key={o.token} className="flex items-center gap-3">
-            <span className="font-body font-normal text-xs text-zinc-500 w-20">
+            <span className="font-body font-normal text-xs text-zinc-400 w-20">
               {o.token}
             </span>
-            <span className="font-body font-normal text-xs text-zinc-400">
+            <span className="font-body font-normal text-xs text-zinc-300">
               {o.val}
             </span>
           </div>
@@ -660,32 +660,32 @@ function TransferRules() {
       <table className="w-full text-sm mb-6">
         <thead>
           <tr className="border-b border-zinc-800">
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-2 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-2 pr-4">
               Period
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-2 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-2 pr-4">
               Max Outbound
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-2 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-2 pr-4">
               Max Transfers
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-2">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-2">
               Cooldown
             </th>
           </tr>
         </thead>
         <tbody>
           <tr className="border-b border-[#1e1e22]">
-            <td className="font-body font-normal text-sm text-zinc-400 py-2 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-2 pr-4">
               24 hours
             </td>
-            <td className="font-body font-normal text-sm text-zinc-400 py-2 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-2 pr-4">
               250,000 USD
             </td>
-            <td className="font-body font-normal text-sm text-zinc-400 py-2 pr-4">
+            <td className="font-body font-normal text-sm text-zinc-300 py-2 pr-4">
               10
             </td>
-            <td className="font-body font-normal text-sm text-zinc-500 py-2">
+            <td className="font-body font-normal text-sm text-zinc-400 py-2">
               0 min
             </td>
           </tr>
@@ -699,25 +699,25 @@ function TransferRules() {
       <div className="flex flex-col gap-2">
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={true} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Require owner co-signature
           </span>
         </label>
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={false} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Queue with 24 hour delay
           </span>
         </label>
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={false} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Require guardian approval (1 of 3)
           </span>
         </label>
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={false} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Block entirely
           </span>
         </label>
@@ -739,7 +739,7 @@ function ParameterConstraints() {
           Parameter Constraints
         </h3>
       </div>
-      <p className="font-body font-normal text-zinc-500 text-sm mb-6 ml-[52px]">
+      <p className="font-body font-normal text-zinc-400 text-sm mb-6 ml-[52px]">
         Set bounds on specific function parameters.
       </p>
 
@@ -808,30 +808,30 @@ function ParameterConstraints() {
       </SectionLabel>
       <div className="space-y-3">
         <div className="flex items-center gap-3">
-          <span className="font-body font-normal text-sm text-zinc-500 w-48">
+          <span className="font-body font-normal text-sm text-zinc-400 w-48">
             Default max slippage
           </span>
           <PolicyInput value="5%" readOnly className="w-20 text-right" />
         </div>
         <div>
-          <span className="font-body font-normal text-xs text-zinc-500 block mb-2">
+          <span className="font-body font-normal text-xs text-zinc-400 block mb-2">
             Per-protocol overrides
           </span>
           <div className="space-y-1 pl-4">
-            <span className="font-body font-normal text-xs text-zinc-600 block">
+            <span className="font-body font-normal text-xs text-zinc-500 block">
               Uniswap v3: 3%
             </span>
-            <span className="font-body font-normal text-xs text-zinc-600 block">
+            <span className="font-body font-normal text-xs text-zinc-500 block">
               1inch: 5%
             </span>
-            <span className="font-body font-normal text-xs text-zinc-600 block">
+            <span className="font-body font-normal text-xs text-zinc-500 block">
               Curve: 1%
             </span>
           </div>
         </div>
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={true} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Block transactions with no slippage protection
           </span>
         </label>
@@ -849,13 +849,13 @@ function ParameterRow({
 }) {
   return (
     <div className="bg-[#141416] rounded px-4 py-3">
-      <span className="font-mono text-xs text-zinc-400 font-medium block mb-2">
+      <span className="font-mono text-xs text-zinc-300 font-medium block mb-2">
         {fn}
       </span>
       <div className="flex flex-wrap gap-x-6 gap-y-1">
         {params.map((p) => (
-          <span key={p.name} className="font-body text-xs text-zinc-500">
-            <span className="text-zinc-500">{p.name}</span>={p.val}
+          <span key={p.name} className="font-body text-xs text-zinc-400">
+            <span className="text-zinc-400">{p.name}</span>={p.val}
             {p.check !== undefined && (
               <span className="ml-1 inline-flex align-middle">
                 <PolicyCheckbox checked={p.check} className="w-3 h-3" />
@@ -881,7 +881,7 @@ function RateLimits() {
           Rate Limits
         </h3>
       </div>
-      <p className="font-body font-normal text-zinc-500 text-sm mb-6 ml-[52px]">
+      <p className="font-body font-normal text-zinc-400 text-sm mb-6 ml-[52px]">
         Throttle transaction frequency and cumulative value.
       </p>
 
@@ -892,10 +892,10 @@ function RateLimits() {
       <table className="w-full text-sm mb-2">
         <thead>
           <tr className="border-b border-zinc-800">
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-2 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-2 pr-4">
               Period
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-2">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-2">
               Max Transactions
             </th>
           </tr>
@@ -907,10 +907,10 @@ function RateLimits() {
             { period: "7 days", max: "500" },
           ].map((r) => (
             <tr key={r.period} className="border-b border-[#1e1e22]">
-              <td className="font-body font-normal text-sm text-zinc-400 py-2 pr-4">
+              <td className="font-body font-normal text-sm text-zinc-300 py-2 pr-4">
                 {r.period}
               </td>
-              <td className="font-body font-normal text-sm text-zinc-400 py-2">
+              <td className="font-body font-normal text-sm text-zinc-300 py-2">
                 {r.max}
               </td>
             </tr>
@@ -918,10 +918,10 @@ function RateLimits() {
         </tbody>
       </table>
       <div className="space-y-1 mb-6">
-        <span className="font-body font-normal text-xs text-zinc-500 block">
+        <span className="font-body font-normal text-xs text-zinc-400 block">
           Burst allowance: 5 transactions within 60 seconds
         </span>
-        <span className="font-body font-normal text-xs text-zinc-500 block">
+        <span className="font-body font-normal text-xs text-zinc-400 block">
           Cooldown after burst: 300 seconds
         </span>
       </div>
@@ -931,10 +931,10 @@ function RateLimits() {
       <table className="w-full text-sm mb-6">
         <thead>
           <tr className="border-b border-zinc-800">
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-2 pr-4">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-2 pr-4">
               Period
             </th>
-            <th className="font-display font-light text-xs tracking-wider text-zinc-500 text-left py-2">
+            <th className="font-display font-light text-xs tracking-wider text-zinc-400 text-left py-2">
               Max Value
             </th>
           </tr>
@@ -946,10 +946,10 @@ function RateLimits() {
             { period: "7 days", max: "5,000,000 USD" },
           ].map((r) => (
             <tr key={r.period} className="border-b border-[#1e1e22]">
-              <td className="font-body font-normal text-sm text-zinc-400 py-2 pr-4">
+              <td className="font-body font-normal text-sm text-zinc-300 py-2 pr-4">
                 {r.period}
               </td>
-              <td className="font-body font-normal text-sm text-zinc-400 py-2">
+              <td className="font-body font-normal text-sm text-zinc-300 py-2">
                 {r.max}
               </td>
             </tr>
@@ -958,7 +958,7 @@ function RateLimits() {
       </table>
 
       {/* Value calculation */}
-      <span className="font-body font-normal text-xs text-zinc-500 block mb-2">
+      <span className="font-body font-normal text-xs text-zinc-400 block mb-2">
         Value calculation includes
       </span>
       <div className="flex flex-col gap-2 mb-6">
@@ -973,7 +973,7 @@ function RateLimits() {
             className="flex items-center gap-2 cursor-pointer"
           >
             <PolicyCheckbox checked={c.on} />
-            <span className="font-body font-normal text-sm text-zinc-400">
+            <span className="font-body font-normal text-sm text-zinc-300">
               {c.label}
             </span>
           </label>
@@ -986,7 +986,7 @@ function RateLimits() {
       </SectionLabel>
       <div className="space-y-4">
         <div>
-          <span className="font-body font-normal text-xs text-zinc-500 block mb-2">
+          <span className="font-body font-normal text-xs text-zinc-400 block mb-2">
             Flag if tx value exceeds 3x average
           </span>
           <div className="flex gap-4">
@@ -1000,7 +1000,7 @@ function RateLimits() {
                 className="flex items-center gap-2 cursor-pointer"
               >
                 <PolicyCheckbox checked={c.on} />
-                <span className="font-body font-normal text-xs text-zinc-400">
+                <span className="font-body font-normal text-xs text-zinc-300">
                   {c.label}
                 </span>
               </label>
@@ -1008,7 +1008,7 @@ function RateLimits() {
           </div>
         </div>
         <div>
-          <span className="font-body font-normal text-xs text-zinc-500 block mb-2">
+          <span className="font-body font-normal text-xs text-zinc-400 block mb-2">
             Flag if tx frequency exceeds 5x average hourly rate
           </span>
           <div className="flex gap-4">
@@ -1022,7 +1022,7 @@ function RateLimits() {
                 className="flex items-center gap-2 cursor-pointer"
               >
                 <PolicyCheckbox checked={c.on} />
-                <span className="font-body font-normal text-xs text-zinc-400">
+                <span className="font-body font-normal text-xs text-zinc-300">
                   {c.label}
                 </span>
               </label>
@@ -1050,7 +1050,7 @@ function TimeRestrictions() {
           Time Restrictions
         </h3>
       </div>
-      <p className="font-body font-normal text-zinc-500 text-sm mb-6 ml-[52px]">
+      <p className="font-body font-normal text-zinc-400 text-sm mb-6 ml-[52px]">
         Define when operators can transact.
       </p>
 
@@ -1058,33 +1058,33 @@ function TimeRestrictions() {
       <SectionLabel className="text-xs block mb-3">Operating Hours</SectionLabel>
       <div className="flex items-center gap-3 mb-4">
         <PolicyToggle checked={false} />
-        <span className="font-body font-normal text-sm text-zinc-400">
+        <span className="font-body font-normal text-sm text-zinc-300">
           Restrict to schedule
         </span>
-        <span className="font-body font-normal text-xs text-zinc-500 ml-2">
+        <span className="font-body font-normal text-xs text-zinc-400 ml-2">
           Disabled
         </span>
       </div>
 
       <div className="opacity-40 pointer-events-none space-y-3 mb-6 pl-4">
         <div className="flex items-center gap-3">
-          <span className="font-body font-normal text-xs text-zinc-500 w-28">
+          <span className="font-body font-normal text-xs text-zinc-400 w-28">
             Timezone
           </span>
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             UTC
           </span>
         </div>
         <div className="flex items-center gap-3">
-          <span className="font-body font-normal text-xs text-zinc-500 w-28">
+          <span className="font-body font-normal text-xs text-zinc-400 w-28">
             Active hours
           </span>
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             08:00 to 22:00
           </span>
         </div>
         <div className="flex items-center gap-3">
-          <span className="font-body font-normal text-xs text-zinc-500 w-28">
+          <span className="font-body font-normal text-xs text-zinc-400 w-28">
             Active days
           </span>
           <div className="flex gap-1">
@@ -1093,7 +1093,7 @@ function TimeRestrictions() {
                 key={`${d}-${i}`}
                 className="flex flex-col items-center gap-1"
               >
-                <span className="font-body font-normal text-[10px] text-zinc-500">
+                <span className="font-body font-normal text-[10px] text-zinc-400">
                   {d}
                 </span>
                 <PolicyCheckbox checked={weekdayChecked[i]} />
@@ -1103,7 +1103,7 @@ function TimeRestrictions() {
         </div>
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={true} />
-          <span className="font-body font-normal text-xs text-zinc-400">
+          <span className="font-body font-normal text-xs text-zinc-300">
             Allow with reduced limits
           </span>
         </label>
@@ -1115,22 +1115,22 @@ function TimeRestrictions() {
       </SectionLabel>
       <div className="space-y-3">
         <div className="flex items-center gap-3">
-          <span className="font-body font-normal text-xs text-zinc-500 w-52">
+          <span className="font-body font-normal text-xs text-zinc-400 w-52">
             Operator session length
           </span>
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             8 hours
           </span>
         </div>
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={true} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Require re-auth after expiry
           </span>
         </label>
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={true} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Auto-revoke if inactive for 7 days
           </span>
         </label>
@@ -1152,7 +1152,7 @@ function EmergencyControls() {
           Emergency Controls
         </h3>
       </div>
-      <p className="font-body font-normal text-zinc-500 text-sm mb-6 ml-[52px]">
+      <p className="font-body font-normal text-zinc-400 text-sm mb-6 ml-[52px]">
         Circuit breakers and intervention mechanisms.
       </p>
 
@@ -1161,53 +1161,53 @@ function EmergencyControls() {
       <div className="space-y-3 mb-6">
         <label className="flex items-center gap-2">
           <PolicyCheckbox checked={true} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Enabled
           </span>
         </label>
         <div className="grid grid-cols-2 gap-x-8 gap-y-2 pl-4">
-          <span className="font-body font-normal text-xs text-zinc-500">
+          <span className="font-body font-normal text-xs text-zinc-400">
             Guardian count
           </span>
-          <span className="font-body font-normal text-sm text-zinc-400">3</span>
-          <span className="font-body font-normal text-xs text-zinc-500">
+          <span className="font-body font-normal text-sm text-zinc-300">3</span>
+          <span className="font-body font-normal text-xs text-zinc-400">
             Required to pause
           </span>
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             1 of 3
           </span>
-          <span className="font-body font-normal text-xs text-zinc-500">
+          <span className="font-body font-normal text-xs text-zinc-400">
             Required to unpause
           </span>
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             2 of 3
           </span>
-          <span className="font-body font-normal text-xs text-zinc-500">
+          <span className="font-body font-normal text-xs text-zinc-400">
             Pause duration
           </span>
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             72 hours
           </span>
         </div>
         <div className="pl-4 space-y-2">
-          <span className="font-body font-normal text-xs text-zinc-500 block">
+          <span className="font-body font-normal text-xs text-zinc-400 block">
             Pause scope
           </span>
           <label className="flex items-center gap-2 cursor-pointer">
             <PolicyCheckbox checked={true} />
-            <span className="font-body font-normal text-xs text-zinc-400">
+            <span className="font-body font-normal text-xs text-zinc-300">
               Freeze all operator activity
             </span>
           </label>
           <label className="flex items-center gap-2 cursor-pointer">
             <PolicyCheckbox checked={true} />
-            <span className="font-body font-normal text-xs text-zinc-400">
+            <span className="font-body font-normal text-xs text-zinc-300">
               Freeze outbound transfers
             </span>
           </label>
           <label className="flex items-center gap-2 cursor-pointer">
             <PolicyCheckbox checked={false} />
-            <span className="font-body font-normal text-xs text-zinc-400">
+            <span className="font-body font-normal text-xs text-zinc-300">
               Freeze all including owner
             </span>
           </label>
@@ -1219,29 +1219,29 @@ function EmergencyControls() {
       <div className="space-y-3 mb-6">
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={true} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Owner can bypass operator policies
           </span>
         </label>
         <div className="flex items-center gap-3 pl-4">
-          <span className="font-body font-normal text-xs text-zinc-500 w-48">
+          <span className="font-body font-normal text-xs text-zinc-400 w-48">
             Owner bypass delay
           </span>
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             0 hours (immediate)
           </span>
         </div>
         <label className="flex items-center gap-2 cursor-pointer">
           <PolicyCheckbox checked={false} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Owner can bypass guardian pause
           </span>
         </label>
         <div className="flex items-center gap-3 pl-4">
-          <span className="font-body font-normal text-xs text-zinc-500 w-48">
+          <span className="font-body font-normal text-xs text-zinc-400 w-48">
             Owner pause override delay
           </span>
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             24 hours
           </span>
         </div>
@@ -1252,28 +1252,28 @@ function EmergencyControls() {
       <div className="space-y-3 mb-6">
         <label className="flex items-center gap-2">
           <PolicyCheckbox checked={true} />
-          <span className="font-body font-normal text-sm text-zinc-400">
+          <span className="font-body font-normal text-sm text-zinc-300">
             Enabled
           </span>
         </label>
         <div className="pl-4 space-y-2">
           <div className="flex items-center gap-3">
-            <span className="font-body font-normal text-xs text-zinc-500 w-28">
+            <span className="font-body font-normal text-xs text-zinc-400 w-28">
               Trigger
             </span>
-            <span className="font-body font-normal text-xs text-zinc-400">
+            <span className="font-body font-normal text-xs text-zinc-300">
               Owner signature OR 2 of 3 guardians
             </span>
           </div>
           <div className="flex items-center gap-3">
-            <span className="font-body font-normal text-xs text-zinc-500 w-28">
+            <span className="font-body font-normal text-xs text-zinc-400 w-28">
               Duration
             </span>
-            <span className="font-body font-normal text-xs text-zinc-400">
+            <span className="font-body font-normal text-xs text-zinc-300">
               Permanent until owner + 2 guardians sign
             </span>
           </div>
-          <span className="font-body font-normal text-xs text-zinc-500 block mt-2">
+          <span className="font-body font-normal text-xs text-zinc-400 block mt-2">
             On activation
           </span>
           {[
@@ -1287,7 +1287,7 @@ function EmergencyControls() {
               className="flex items-center gap-2 cursor-pointer"
             >
               <PolicyCheckbox checked={c.on} />
-              <span className="font-body font-normal text-xs text-zinc-400">
+              <span className="font-body font-normal text-xs text-zinc-300">
                 {c.label}
               </span>
             </label>
@@ -1317,7 +1317,7 @@ function EmergencyControls() {
             className="flex items-center gap-2 cursor-pointer"
           >
             <PolicyCheckbox checked={c.on} />
-            <span className="font-body font-normal text-sm text-zinc-400">
+            <span className="font-body font-normal text-sm text-zinc-300">
               {c.label}
             </span>
           </label>
@@ -1336,22 +1336,22 @@ function PolicySummary() {
     <div className="col-span-3 border-l border-zinc-800 bg-[#111113] p-6 sticky top-[3.5rem] h-[calc(100vh-3.5rem)] overflow-y-auto">
       <SectionLabel className="block mb-4">Policy Summary</SectionLabel>
 
-      <div className="font-body font-normal text-xs text-zinc-500 space-y-4">
+      <div className="font-body font-normal text-xs text-zinc-400 space-y-4">
         <div className="space-y-1">
           <p>
-            <span className="text-zinc-600">Account:</span> Trading
+            <span className="text-zinc-500">Account:</span> Trading
             (0x7a3f...8b2e)
           </p>
           <p>
-            <span className="text-zinc-600">Chains:</span> Ethereum, Arbitrum,
+            <span className="text-zinc-500">Chains:</span> Ethereum, Arbitrum,
             Base
           </p>
           <p>
-            <span className="text-zinc-600">Last updated:</span> 2026-02-18
+            <span className="text-zinc-500">Last updated:</span> 2026-02-18
             14:32 UTC
           </p>
           <p>
-            <span className="text-zinc-600">Operators:</span> 2 active
+            <span className="text-zinc-500">Operators:</span> 2 active
           </p>
         </div>
 
@@ -1430,7 +1430,7 @@ function PolicyBuilderPage() {
             <h2 className="font-display font-light text-2xl tracking-wider mb-1">
               Policy Builder
             </h2>
-            <p className="font-body font-normal text-sm text-zinc-500">
+            <p className="font-body font-normal text-sm text-zinc-400">
               Trading Account — 0x7a3f...8b2e
             </p>
           </div>

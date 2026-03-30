@@ -83,7 +83,7 @@ function TemplatesPage() {
         <h2 className="font-display font-light text-2xl tracking-wider mt-2">
           Policy Templates
         </h2>
-        <p className="font-body font-normal text-zinc-500 mt-2">
+        <p className="font-body font-normal text-zinc-400 mt-2">
           Pre-built policy configurations for common use cases. Each template is
           one-click to apply, then fully customizable.
         </p>
@@ -95,16 +95,16 @@ function TemplatesPage() {
               <h3 className="font-display font-light text-xl tracking-wider mt-3">
                 {template.title}
               </h3>
-              <p className="font-body font-normal text-zinc-500 text-sm mt-1">
+              <p className="font-body font-normal text-zinc-400 text-sm mt-1">
                 {template.subtitle}
               </p>
 
               <GradientDivider className="my-4" />
 
-              <div className="space-y-2 font-body font-normal text-sm text-zinc-400">
+              <div className="space-y-2 font-body font-normal text-sm text-zinc-300">
                 {template.details.map((detail) => (
                   <div key={detail.label}>
-                    <span className="text-zinc-500">{detail.label}:</span>{" "}
+                    <span className="text-zinc-400">{detail.label}:</span>{" "}
                     {detail.value}
                   </div>
                 ))}
@@ -137,13 +137,13 @@ function TemplatesPage() {
         <GradientDivider className="my-8" />
 
         <div className="text-center">
-          <p className="font-body font-normal text-sm text-zinc-500">
+          <p className="font-body font-normal text-sm text-zinc-400">
             Need a custom template? Start with any template above and customize
             every parameter in the Policy Builder.
           </p>
           <button
             type="button"
-            className="mt-3 font-display font-light text-sm tracking-wider text-zinc-400 hover:text-[#F0F0F3] transition-colors"
+            className="mt-3 font-display font-light text-sm tracking-wider text-zinc-300 hover:text-[#F0F0F3] transition-colors"
           >
             Go to Policy Builder &rarr;
           </button>
