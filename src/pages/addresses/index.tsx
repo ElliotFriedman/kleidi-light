@@ -71,7 +71,7 @@ const verificationTiers = [
     dotColor: "bg-zinc-400",
     description: "Owner has manually confirmed this address",
     trust: "Medium trust",
-    trustColor: "text-zinc-500",
+    trustColor: "text-zinc-400",
   },
   {
     title: "Unverified",
@@ -123,7 +123,7 @@ function VerificationBadge({
       className={
         isKleidi
           ? "inline-flex items-center gap-1 bg-emerald-400/10 text-emerald-400 border border-emerald-400/20 rounded-full px-2 py-0.5 text-xs"
-          : "inline-flex items-center gap-1 bg-zinc-700/50 text-zinc-400 border border-zinc-700 rounded-full px-2 py-0.5 text-xs"
+          : "inline-flex items-center gap-1 bg-zinc-700/50 text-zinc-300 border border-zinc-700 rounded-full px-2 py-0.5 text-xs"
       }
     >
       {isKleidi && (
@@ -160,7 +160,7 @@ function TypeBadge({ type }: { type: "Contract" | "EOA" }) {
       className={
         type === "Contract"
           ? "inline-flex items-center bg-blue-400/10 text-blue-400 border border-blue-400/20 rounded px-2 py-0.5 text-xs"
-          : "inline-flex items-center bg-zinc-700/50 text-zinc-400 border border-zinc-700 rounded px-2 py-0.5 text-xs"
+          : "inline-flex items-center bg-zinc-700/50 text-zinc-300 border border-zinc-700 rounded px-2 py-0.5 text-xs"
       }
     >
       {type}
@@ -178,7 +178,7 @@ function AddressesPage() {
           <h2 className="font-display font-light text-2xl tracking-wider mt-2">
             Verified Addresses
           </h2>
-          <p className="font-body font-normal text-zinc-500 mt-1">
+          <p className="font-body font-normal text-zinc-400 mt-1">
             Verified address registry — the source of truth for transfer
             destinations and contract interactions.
           </p>
@@ -189,25 +189,25 @@ function AddressesPage() {
           <table className="w-full">
             <thead>
               <tr className="border-b border-[#1e1e22]">
-                <th className="text-left px-4 py-3 font-display font-light text-sm text-zinc-500">
+                <th className="text-left px-4 py-3 font-display font-light text-sm text-zinc-400">
                   Label
                 </th>
-                <th className="text-left px-4 py-3 font-display font-light text-sm text-zinc-500">
+                <th className="text-left px-4 py-3 font-display font-light text-sm text-zinc-400">
                   Address
                 </th>
-                <th className="text-left px-4 py-3 font-display font-light text-sm text-zinc-500">
+                <th className="text-left px-4 py-3 font-display font-light text-sm text-zinc-400">
                   Type
                 </th>
-                <th className="text-left px-4 py-3 font-display font-light text-sm text-zinc-500">
+                <th className="text-left px-4 py-3 font-display font-light text-sm text-zinc-400">
                   Chains
                 </th>
-                <th className="text-left px-4 py-3 font-display font-light text-sm text-zinc-500">
+                <th className="text-left px-4 py-3 font-display font-light text-sm text-zinc-400">
                   Added
                 </th>
-                <th className="text-left px-4 py-3 font-display font-light text-sm text-zinc-500">
+                <th className="text-left px-4 py-3 font-display font-light text-sm text-zinc-400">
                   Verified
                 </th>
-                <th className="text-left px-4 py-3 font-display font-light text-sm text-zinc-500">
+                <th className="text-left px-4 py-3 font-display font-light text-sm text-zinc-400">
                   Source
                 </th>
               </tr>
@@ -221,7 +221,7 @@ function AddressesPage() {
                   <td className="px-4 py-3 font-body font-normal text-sm">
                     {addr.label}
                   </td>
-                  <td className="px-4 py-3 font-body font-normal text-sm text-zinc-500 font-mono">
+                  <td className="px-4 py-3 font-body font-normal text-sm text-zinc-400 font-mono">
                     {addr.address}
                   </td>
                   <td className="px-4 py-3">
@@ -230,7 +230,7 @@ function AddressesPage() {
                   <td className="px-4 py-3">
                     <div className="flex items-center gap-1">
                       {addr.chains[0] === "All" ? (
-                        <span className="font-body font-normal text-xs text-zinc-500">
+                        <span className="font-body font-normal text-xs text-zinc-400">
                           All chains
                         </span>
                       ) : (
@@ -240,13 +240,13 @@ function AddressesPage() {
                       )}
                     </div>
                   </td>
-                  <td className="px-4 py-3 font-body font-normal text-sm text-zinc-500">
+                  <td className="px-4 py-3 font-body font-normal text-sm text-zinc-400">
                     {addr.added}
                   </td>
                   <td className="px-4 py-3">
                     <VerificationBadge verification={addr.verification} />
                   </td>
-                  <td className="px-4 py-3 font-body font-normal text-sm text-zinc-500">
+                  <td className="px-4 py-3 font-body font-normal text-sm text-zinc-400">
                     {addr.source}
                   </td>
                 </tr>
@@ -269,7 +269,7 @@ function AddressesPage() {
                     {tier.title}
                   </span>
                 </div>
-                <p className="font-body font-normal text-xs text-zinc-500 mb-3">
+                <p className="font-body font-normal text-xs text-zinc-400 mb-3">
                   {tier.description}
                 </p>
                 <span
@@ -297,11 +297,11 @@ function AddressesPage() {
                 </span>
               </div>
               <PolicyInput placeholder="Search by name, address, or protocol..." />
-              <p className="font-body font-normal text-xs text-zinc-500 mt-2">
+              <p className="font-body font-normal text-xs text-zinc-400 mt-2">
                 Auto-resolves protocol name, ABI, deployment chains, and
                 verification status
               </p>
-              <p className="font-body font-normal text-xs text-zinc-600 mt-1">
+              <p className="font-body font-normal text-xs text-zinc-500 mt-1">
                 Cross-references against known addresses from protocol
                 documentation
               </p>
@@ -320,12 +320,12 @@ function AddressesPage() {
                 <PolicyInput placeholder="Label (e.g., Fund Treasury)" />
                 <div className="flex items-center gap-2">
                   <PolicyCheckbox checked={false} />
-                  <span className="font-body font-normal text-sm text-zinc-400">
+                  <span className="font-body font-normal text-sm text-zinc-300">
                     Verify via micro-transaction
                   </span>
                 </div>
                 <div>
-                  <span className="font-body font-normal text-xs text-zinc-500">
+                  <span className="font-body font-normal text-xs text-zinc-400">
                     Activation delay: 48 hours
                   </span>
                   <div className="flex items-center gap-2 mt-2">
@@ -335,7 +335,7 @@ function AddressesPage() {
                         className={`px-3 py-1.5 rounded text-xs font-display font-light transition-colors ${
                           opt === "48h"
                             ? "border-2 border-[#F0F0F3] text-[#F0F0F3]"
-                            : "border border-zinc-700 text-zinc-500 hover:border-zinc-600"
+                            : "border border-zinc-700 text-zinc-400 hover:border-zinc-600"
                         }`}
                       >
                         {opt}
@@ -353,7 +353,7 @@ function AddressesPage() {
 
         <div>
           <SectionLabel>CONTRACT REGISTRY</SectionLabel>
-          <p className="font-body font-normal text-zinc-500 text-sm mt-1 mb-4">
+          <p className="font-body font-normal text-zinc-400 text-sm mt-1 mb-4">
             Searchable directory of verified protocol contracts across all
             supported chains.
           </p>
@@ -366,11 +366,11 @@ function AddressesPage() {
                   <span className="font-display font-light text-sm">
                     {protocol.name}
                   </span>
-                  <span className="font-body font-normal text-xs text-zinc-500">
+                  <span className="font-body font-normal text-xs text-zinc-400">
                     {protocol.category}
                   </span>
                 </div>
-                <p className="font-body font-normal text-xs text-zinc-500 mb-3">
+                <p className="font-body font-normal text-xs text-zinc-400 mb-3">
                   {protocol.contracts}
                 </p>
                 <div className="flex items-center gap-1 mb-3">
@@ -382,7 +382,7 @@ function AddressesPage() {
                   <span className="font-body font-normal text-xs text-emerald-400">
                     Audited &#10003;
                   </span>
-                  <button className="px-3 py-1.5 rounded border border-zinc-700 text-xs font-display font-light tracking-wider text-zinc-400 hover:border-zinc-500 hover:bg-zinc-900 transition-colors">
+                  <button className="px-3 py-1.5 rounded border border-zinc-700 text-xs font-display font-light tracking-wider text-zinc-300 hover:border-zinc-500 hover:bg-zinc-900 transition-colors">
                     Add to Whitelist
                   </button>
                 </div>

@@ -12,7 +12,7 @@ export function PolicyEngineLayout({
 
       <div className="flex-1 flex flex-col">
         <header className="h-14 border-b border-zinc-800 flex items-center px-6 sticky top-0 bg-[#0a0a0b] z-10">
-          <span className="font-display font-light text-sm tracking-widest uppercase text-zinc-500">
+          <span className="font-display font-light text-sm tracking-widest uppercase text-zinc-400">
             Kleidi Policy Engine
           </span>
         </header>
